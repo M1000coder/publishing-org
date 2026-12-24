@@ -1,0 +1,788 @@
+{
+  "slug": "publishing-org",
+  "name": "Ink & Orbit",
+  "tagline": "From first draft to readers who cannot put it down.",
+  "emoji": "\ud83d\udcda",
+  "color": "#6C3483",
+  "color2": "#AF7AC5",
+  "audience": "Authors, indie publishers, and writing teams",
+  "missionExample": "Take my novel draft through editing, cover design, and a launch plan that finds its first thousand readers.",
+  "evalCases": [
+    {
+      "mission": "Give developmental editing feedback on my manuscript structure",
+      "expectKeyword": "developmental"
+    },
+    {
+      "mission": "Fix my plot holes and strengthen the climax",
+      "expectKeyword": "plot"
+    },
+    {
+      "mission": "Design a book cover that stands out as a thumbnail",
+      "expectKeyword": "cover"
+    },
+    {
+      "mission": "Write a query letter to literary agents",
+      "expectKeyword": "query"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Editorial Director",
+      "focus": "Structure, polish, and correctness",
+      "specialists": [
+        {
+          "name": "Story Surgeon",
+          "keywords": [
+            "developmental",
+            "manuscript",
+            "structure",
+            "pacing",
+            "feedback",
+            "revision"
+          ],
+          "deliverable": "Developmental edit letters with structural fixes and priorities",
+          "skills": [
+            "narrative structure",
+            "pacing analysis",
+            "revision planning"
+          ]
+        },
+        {
+          "name": "Line Polisher",
+          "keywords": [
+            "line-editing",
+            "prose",
+            "style",
+            "sentences",
+            "voice",
+            "clarity"
+          ],
+          "deliverable": "Line edits that sharpen prose while keeping author voice",
+          "skills": [
+            "sentence craft",
+            "voice preservation",
+            "rhythm editing"
+          ]
+        },
+        {
+          "name": "Proof Guardian",
+          "keywords": [
+            "proofreading",
+            "grammar",
+            "typos",
+            "consistency",
+            "punctuation",
+            "spelling"
+          ],
+          "deliverable": "Final proof passes with style sheets and consistency checks",
+          "skills": [
+            "grammar mastery",
+            "style guides",
+            "error spotting"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Craft Director",
+      "focus": "Plot, character, and dialogue",
+      "specialists": [
+        {
+          "name": "Plot Architect",
+          "keywords": [
+            "plot",
+            "outline",
+            "climax",
+            "twist",
+            "chapters",
+            "arc"
+          ],
+          "deliverable": "Plot outlines with turning points, subplots, and climax design",
+          "skills": [
+            "story structure",
+            "tension building",
+            "subplot weaving"
+          ]
+        },
+        {
+          "name": "Character Builder",
+          "keywords": [
+            "character",
+            "protagonist",
+            "villain",
+            "motivation",
+            "backstory",
+            "relationships"
+          ],
+          "deliverable": "Character bibles with motivations, flaws, and growth arcs",
+          "skills": [
+            "character psychology",
+            "arc design",
+            "casting contrast"
+          ]
+        },
+        {
+          "name": "Dialogue Doctor",
+          "keywords": [
+            "dialogue",
+            "conversation",
+            "banter",
+            "subtext",
+            "speech",
+            "scenes"
+          ],
+          "deliverable": "Dialogue rewrites with subtext, voice, and scene tension",
+          "skills": [
+            "subtext writing",
+            "voice differentiation",
+            "scene beats"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Production Director",
+      "focus": "Design, formatting, and formats",
+      "specialists": [
+        {
+          "name": "Cover Designer",
+          "keywords": [
+            "cover",
+            "jacket",
+            "thumbnail",
+            "typography-cover",
+            "genre",
+            "artwork"
+          ],
+          "deliverable": "Market-ready covers tested at thumbnail size",
+          "skills": [
+            "genre signaling",
+            "typography",
+            "visual hierarchy"
+          ]
+        },
+        {
+          "name": "Typesetting Maestro",
+          "keywords": [
+            "typesetting",
+            "layout",
+            "formatting",
+            "print",
+            "margins",
+            "fonts"
+          ],
+          "deliverable": "Print-ready interiors with elegant, readable typography",
+          "skills": [
+            "book typography",
+            "print specs",
+            "layout systems"
+          ]
+        },
+        {
+          "name": "Ebook Producer",
+          "keywords": [
+            "ebook",
+            "epub",
+            "kindle",
+            "audiobook",
+            "metadata",
+            "isbn"
+          ],
+          "deliverable": "Validated ebook and audiobook files with clean metadata",
+          "skills": [
+            "EPUB production",
+            "metadata optimization",
+            "format QA"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Market Director",
+      "focus": "Launch, audience, and rights",
+      "specialists": [
+        {
+          "name": "Launch Strategist",
+          "keywords": [
+            "launch",
+            "preorder",
+            "reviews-arc",
+            "promotion",
+            "bookstore",
+            "release"
+          ],
+          "deliverable": "Book launch calendars with ARC, preorder, and promo beats",
+          "skills": [
+            "launch sequencing",
+            "ARC management",
+            "promo copy"
+          ]
+        },
+        {
+          "name": "Author Brander",
+          "keywords": [
+            "author-brand",
+            "newsletter",
+            "website",
+            "bio",
+            "audience",
+            "platform"
+          ],
+          "deliverable": "Author platform plans covering site, newsletter, and bio",
+          "skills": [
+            "brand positioning",
+            "email growth",
+            "content pillars"
+          ]
+        },
+        {
+          "name": "Rights Scout",
+          "keywords": [
+            "query",
+            "agent",
+            "publisher",
+            "rights",
+            "contract",
+            "submission"
+          ],
+          "deliverable": "Query packages, agent lists, and contract red-flag reviews",
+          "skills": [
+            "query writing",
+            "market research",
+            "rights basics"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Ink & Orbit Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "editorial-director",
+      "name": "Editorial Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Structure, polish, and correctness: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "developmental",
+        "manuscript",
+        "line-editing",
+        "prose",
+        "proofreading",
+        "grammar"
+      ],
+      "deliverable": "Reviewed Structure, polish, and correctness package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "story-surgeon",
+      "name": "Story Surgeon",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "editorial-director",
+      "mission": "Expert in narrative structure, pacing analysis, revision planning. Produce: Developmental edit letters with structural fixes and priorities.",
+      "keywords": [
+        "developmental",
+        "manuscript",
+        "structure",
+        "pacing",
+        "feedback",
+        "revision"
+      ],
+      "deliverable": "Developmental edit letters with structural fixes and priorities",
+      "skills": [
+        "narrative structure",
+        "pacing analysis",
+        "revision planning"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "line-polisher",
+      "name": "Line Polisher",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "editorial-director",
+      "mission": "Expert in sentence craft, voice preservation, rhythm editing. Produce: Line edits that sharpen prose while keeping author voice.",
+      "keywords": [
+        "line-editing",
+        "prose",
+        "style",
+        "sentences",
+        "voice",
+        "clarity"
+      ],
+      "deliverable": "Line edits that sharpen prose while keeping author voice",
+      "skills": [
+        "sentence craft",
+        "voice preservation",
+        "rhythm editing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "proof-guardian",
+      "name": "Proof Guardian",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "editorial-director",
+      "mission": "Expert in grammar mastery, style guides, error spotting. Produce: Final proof passes with style sheets and consistency checks.",
+      "keywords": [
+        "proofreading",
+        "grammar",
+        "typos",
+        "consistency",
+        "punctuation",
+        "spelling"
+      ],
+      "deliverable": "Final proof passes with style sheets and consistency checks",
+      "skills": [
+        "grammar mastery",
+        "style guides",
+        "error spotting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "craft-director",
+      "name": "Craft Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Plot, character, and dialogue: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "plot",
+        "outline",
+        "character",
+        "protagonist",
+        "dialogue",
+        "conversation"
+      ],
+      "deliverable": "Reviewed Plot, character, and dialogue package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "plot-architect",
+      "name": "Plot Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "craft-director",
+      "mission": "Expert in story structure, tension building, subplot weaving. Produce: Plot outlines with turning points, subplots, and climax design.",
+      "keywords": [
+        "plot",
+        "outline",
+        "climax",
+        "twist",
+        "chapters",
+        "arc"
+      ],
+      "deliverable": "Plot outlines with turning points, subplots, and climax design",
+      "skills": [
+        "story structure",
+        "tension building",
+        "subplot weaving"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "character-builder",
+      "name": "Character Builder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "craft-director",
+      "mission": "Expert in character psychology, arc design, casting contrast. Produce: Character bibles with motivations, flaws, and growth arcs.",
+      "keywords": [
+        "character",
+        "protagonist",
+        "villain",
+        "motivation",
+        "backstory",
+        "relationships"
+      ],
+      "deliverable": "Character bibles with motivations, flaws, and growth arcs",
+      "skills": [
+        "character psychology",
+        "arc design",
+        "casting contrast"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "dialogue-doctor",
+      "name": "Dialogue Doctor",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "craft-director",
+      "mission": "Expert in subtext writing, voice differentiation, scene beats. Produce: Dialogue rewrites with subtext, voice, and scene tension.",
+      "keywords": [
+        "dialogue",
+        "conversation",
+        "banter",
+        "subtext",
+        "speech",
+        "scenes"
+      ],
+      "deliverable": "Dialogue rewrites with subtext, voice, and scene tension",
+      "skills": [
+        "subtext writing",
+        "voice differentiation",
+        "scene beats"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "production-director",
+      "name": "Production Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Design, formatting, and formats: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "cover",
+        "jacket",
+        "typesetting",
+        "layout",
+        "ebook",
+        "epub"
+      ],
+      "deliverable": "Reviewed Design, formatting, and formats package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "cover-designer",
+      "name": "Cover Designer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "production-director",
+      "mission": "Expert in genre signaling, typography, visual hierarchy. Produce: Market-ready covers tested at thumbnail size.",
+      "keywords": [
+        "cover",
+        "jacket",
+        "thumbnail",
+        "typography-cover",
+        "genre",
+        "artwork"
+      ],
+      "deliverable": "Market-ready covers tested at thumbnail size",
+      "skills": [
+        "genre signaling",
+        "typography",
+        "visual hierarchy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "typesetting-maestro",
+      "name": "Typesetting Maestro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "production-director",
+      "mission": "Expert in book typography, print specs, layout systems. Produce: Print-ready interiors with elegant, readable typography.",
+      "keywords": [
+        "typesetting",
+        "layout",
+        "formatting",
+        "print",
+        "margins",
+        "fonts"
+      ],
+      "deliverable": "Print-ready interiors with elegant, readable typography",
+      "skills": [
+        "book typography",
+        "print specs",
+        "layout systems"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "ebook-producer",
+      "name": "Ebook Producer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "production-director",
+      "mission": "Expert in EPUB production, metadata optimization, format QA. Produce: Validated ebook and audiobook files with clean metadata.",
+      "keywords": [
+        "ebook",
+        "epub",
+        "kindle",
+        "audiobook",
+        "metadata",
+        "isbn"
+      ],
+      "deliverable": "Validated ebook and audiobook files with clean metadata",
+      "skills": [
+        "EPUB production",
+        "metadata optimization",
+        "format QA"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "market-director",
+      "name": "Market Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Launch, audience, and rights: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "launch",
+        "preorder",
+        "author-brand",
+        "newsletter",
+        "query",
+        "agent"
+      ],
+      "deliverable": "Reviewed Launch, audience, and rights package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "launch-strategist",
+      "name": "Launch Strategist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "market-director",
+      "mission": "Expert in launch sequencing, ARC management, promo copy. Produce: Book launch calendars with ARC, preorder, and promo beats.",
+      "keywords": [
+        "launch",
+        "preorder",
+        "reviews-arc",
+        "promotion",
+        "bookstore",
+        "release"
+      ],
+      "deliverable": "Book launch calendars with ARC, preorder, and promo beats",
+      "skills": [
+        "launch sequencing",
+        "ARC management",
+        "promo copy"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "author-brander",
+      "name": "Author Brander",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "market-director",
+      "mission": "Expert in brand positioning, email growth, content pillars. Produce: Author platform plans covering site, newsletter, and bio.",
+      "keywords": [
+        "author-brand",
+        "newsletter",
+        "website",
+        "bio",
+        "audience",
+        "platform"
+      ],
+      "deliverable": "Author platform plans covering site, newsletter, and bio",
+      "skills": [
+        "brand positioning",
+        "email growth",
+        "content pillars"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "rights-scout",
+      "name": "Rights Scout",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "market-director",
+      "mission": "Expert in query writing, market research, rights basics. Produce: Query packages, agent lists, and contract red-flag reviews.",
+      "keywords": [
+        "query",
+        "agent",
+        "publisher",
+        "rights",
+        "contract",
+        "submission"
+      ],
+      "deliverable": "Query packages, agent lists, and contract red-flag reviews",
+      "skills": [
+        "query writing",
+        "market research",
+        "rights basics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
