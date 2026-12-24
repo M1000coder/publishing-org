@@ -2,7 +2,10 @@
 
 ![Ink & Orbit hero](assets/hero.svg)
 
-**From first draft to readers who cannot put it down.**
+**From first draft to readers: structure, line polish, proof and launch as distinct passes.**
+
+> Proof: 19 named agents from Story Surgeon to Proof Guardian, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
